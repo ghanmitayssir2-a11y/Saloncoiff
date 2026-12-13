@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salon Yasmine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <button class="logo" data-page="accueil">Salon Yasmine</button>
+    <nav>
+      <button data-page="accueil">Accueil</button>
+      <button data-page="tarifs">Prix et modèles</button>
+      <button data-page="reservation">Réservation</button>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil" class="page">
+      <div class="texte">
+        <p class="script">Bienvenue, ma chère cliente ♡</p>
+        <h1>Salon <span>Yasmine</span></h1>
+        <p>Coiffure, sourcils, cils, ongles, massage et épilation : prenez un moment pour vous.</p>
+        <div class="actions">
+          <button class="btn plein" data-page="reservation">Réserver</button>
+          <button class="btn" data-page="tarifs">Prix et modèles</button>
+        </div>
+      </div>
+      <img class="photo" src="photos/fond.jpg" alt="Coiffure bouclée">
+    </section>
+    <section id="tarifs" class="page">
+      <h2>Nos prix et modèles</h2>
+      <div class="grille">
+      <article><img src="photos/brushing.jpg" alt="Brushing"><h3>Brushing</h3><p>Boucles et coiffage pour toutes les occasions.</p><strong class="prix">15 DT</strong></article>
+      <article><img src="photos/soin.jpg" alt="Soin des cheveux"><h3>Soin des cheveux</h3><p>Soin nourrissant pour des cheveux forts.</p><strong class="prix">35 DT</strong></article>
+      <article><img src="photos/shampoing.jpg" alt="Shampoing"><h3>Shampoing</h3><p>Lavage en douceur et fraîcheur.</p><strong class="prix">10 DT</strong></article>
+      <article><img src="photos/sourcils.jpg" alt="Sourcils"><h3>Sourcils</h3><p>Forme et teinture des sourcils.</p><strong class="prix">15 DT</strong></article>
+      <article><img src="photos/cils.jpg" alt="Extensions cil à cil"><h3>Extensions cil à cil</h3><p>Un regard intense et naturel.</p><strong class="prix">60 DT</strong></article>
+      <article><img src="photos/ongles.jpg" alt="Faux ongles"><h3>Faux ongles</h3><p>Pose en gel ou résine.</p><strong class="prix">40 DT</strong></article>
+      <article><img src="photos/massage.jpg" alt="Massage"><h3>Massage</h3><p>Détente du dos et des épaules.</p><strong class="prix">50 DT</strong></article>
+      <article id="carte-epil"><img src="photos/epil-corps.svg" alt="Épilation"><h3>Épilation</h3><p>Visage, moustache, jambes, bras, aisselles, corps.</p><strong class="prix">à partir de 5 DT</strong>
+        <button class="btn" id="voir-epil" aria-expanded="false" aria-controls="zones">Voir les choix</button></article>
+      </div>
+      <div id="zones" hidden>
+      <h2 class="titre2">Épilation</h2>
+      <div class="grille">
+      <article><img src="photos/epil-visage.svg" alt="Visage"><h3>Visage</h3><p></p><strong class="prix">15 DT</strong></article>
+      <article><img src="photos/epil-moustache.svg" alt="Moustache"><h3>Moustache</h3><p></p><strong class="prix">5 DT</strong></article>
+      <article><img src="photos/epil-pieds.svg" alt="Pieds et jambes"><h3>Pieds et jambes</h3><p></p><strong class="prix">25 DT</strong></article>
+      <article><img src="photos/epil-mains.svg" alt="Mains et bras"><h3>Mains et bras</h3><p></p><strong class="prix">20 DT</strong></article>
+      <article><img src="photos/epil-aisselles.svg" alt="Aisselles"><h3>Aisselles</h3><p></p><strong class="prix">10 DT</strong></article>
+      <article><img src="photos/epil-corps.svg" alt="Corps complet"><h3>Corps complet</h3><p></p><strong class="prix">70 DT</strong></article>
+      </div>
+      </div>
+    </section>
+    <section id="reservation" class="page">
+      <h2>Réservation</h2>
+      <form id="form">
+        <label>Nom <input id="nom" required></label>
+        <label>Prénom <input id="prenom" required></label>
+        <label>Téléphone <input type="tel" id="tel" pattern="[0-9]{8}" title="8 chiffres" required></label>
+        <fieldset class="large"><legend>Services (vous pouvez en choisir plusieurs)</legend><label class="choix"><input type="checkbox" name="service" value="Brushing" data-prix="15"><span>Brushing</span><strong>15 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Soin des cheveux" data-prix="35"><span>Soin des cheveux</span><strong>35 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Shampoing" data-prix="10"><span>Shampoing</span><strong>10 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Sourcils" data-prix="15"><span>Sourcils</span><strong>15 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Extensions cil à cil" data-prix="60"><span>Extensions cil à cil</span><strong>60 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Faux ongles" data-prix="40"><span>Faux ongles</span><strong>40 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Massage" data-prix="50"><span>Massage</span><strong>50 DT</strong></label><details><summary>Épilation (voir les choix)</summary><label class="choix"><input type="checkbox" name="service" value="Épilation visage" data-prix="15" data-epil="zone"><span>Visage</span><strong>15 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Épilation moustache" data-prix="5" data-epil="zone"><span>Moustache</span><strong>5 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Épilation pieds et jambes" data-prix="25" data-epil="zone"><span>Pieds et jambes</span><strong>25 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Épilation mains et bras" data-prix="20" data-epil="zone"><span>Mains et bras</span><strong>20 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Épilation aisselles" data-prix="10" data-epil="zone"><span>Aisselles</span><strong>10 DT</strong></label><label class="choix"><input type="checkbox" name="service" value="Épilation corps complet" data-prix="70" data-epil="tout"><span>Corps complet</span><strong>70 DT</strong></label></details><p id="total" aria-live="polite">Total : 0 DT</p></fieldset>
+        <label>Date <input type="date" id="date" required></label>
+        <label>Heure <select id="heure" required><option value="">Choisir...</option></select></label>
+        <p id="erreur" class="large" role="alert"></p>
+        <button class="btn plein large">Envoyer la réservation sur WhatsApp</button>
+      </form>
+      <div id="confirmation" role="status" hidden></div>
+    </section>
+  </main>
+  <footer>Ouvert du mardi au dimanche, de 9h à 19h · Site exemple</footer>
+  <script src="script.js"></script>
+</body>
+</html>
